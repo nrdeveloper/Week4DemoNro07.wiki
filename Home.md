@@ -15,7 +15,6 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
 
 
 
-
-[uml](https://github.com/nrdeveloper/Week4DemoNro07/blob/5fd22b3290386fd763ed4e07054d9db5314c460e/doc/usecase.png)
+![](https://github.com/nrdeveloper/Week4DemoNro07/blob/5fd22b3290386fd763ed4e07054d9db5314c460e/doc/usecase.png)
 
 
